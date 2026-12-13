@@ -1,22 +1,20 @@
 # Genshin Impact Build Data
 
-A comprehensive reference for Genshin Impact character builds, weapon stats, artifact sets, and team compositions.
+A sample dataset of Genshin Impact character information including name, element, weapon type, and rarity.
 
-## Overview
+## What's Inside
 
-This repository contains structured data and guides for Genshin Impact players looking to optimize their builds. For the latest guides, tier lists, and detailed build recommendations, visit [Genshin Impact Wiki](https://genshinimpactwiki.com).
+This repository contains a simple JSON file with 5 character entries:
 
-## What's Covered
+- **Hu Tao** - Pyro / Polearm
+- **Xiao** - Anemo / Polearm  
+- **Ganyu** - Cryo / Bow
+- **Raiden Shogun** - Electro / Polearm
+- **Nahida** - Dendro / Catalyst
 
-- **Character Build Guides** – recommended artifacts, weapons, and talent priority for every playable character.
-- **Material Calculation Sheets** – daily and weekly farming routes to level characters and weapons efficiently.
-- **Weapon & Artifact Statistics** – base attack, substats, and optimal main-stat choices.
-- **Team Composition Tips** – elemental reaction mechanics and synergy guides.
-
-## Quick Start
+## Example Usage
 
 ```python
-# Example: load character data
 import json
 
 with open("data/characters.json") as f:
@@ -28,8 +26,4 @@ for char in characters:
 
 ## Resources
 
-For up-to-date build guides, material calculators, and team composition advice, check out [genshinimpactwiki.com](https://genshinimpactwiki.com).
-
----
-
-*Last updated: December 2026. Data reflects the current Genshin Impact version.*
+For more detailed Genshin Impact builds and guides, visit [genshinimpactwiki.com](https://genshinimpactwiki.com).
