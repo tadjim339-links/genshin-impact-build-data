@@ -1,0 +1,7 @@
+[
+  {"name": "Hu Tao", "element": "Pyro", "weapon_type": "Polearm", "rarity": 5},
+  {"name": "Xiao", "element": "Anemo", "weapon_type": "Polearm", "rarity": 5},
+  {"name": "Ganyu", "element": "Cryo", "weapon_type": "Bow", "rarity": 5},
+  {"name": "Raiden Shogun", "element": "Electro", "weapon_type": "Polearm", "rarity": 5},
+  {"name": "Nahida", "element": "Dendro", "weapon_type": "Catalyst", "rarity": 5}
+]
